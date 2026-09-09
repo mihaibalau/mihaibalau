@@ -12,8 +12,7 @@
 
 Master’s student in Software Engineering. Keen to keep learning and improving, especially in fintech, cloud, and AI. Enjoy building full‑stack apps with React, but I’m comfortable with both frontend and backend, having worked extensively on backend-only projects as well. Open to any kind of challenge.
 
-🌱 &nbsp;I'm currently learning **artificial intelligence, cloud technologies, and software architecture**  
-⚡ &nbsp;Fun fact: **I enjoy understanding how things work from the frontend to the backend**
+⚡ &nbsp;I'm currently learning **artificial intelligence, cloud technologies, and software architecture**  
 
 ### 🛠️ Tech Stack
 
